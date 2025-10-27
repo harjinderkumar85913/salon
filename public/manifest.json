@@ -1,0 +1,21 @@
+{
+  "name": "Jassal Brother Salon",
+  "short_name": "JassalSalon",
+  "description": "Professional men's and kids' haircuts in Bhikhowal, Punjab.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/128/17365/17365673.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/128/17365/17365673.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
